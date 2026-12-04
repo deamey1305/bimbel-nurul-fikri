@@ -4,7 +4,7 @@ Mini project tes teknis **Frontend Magang** (PT Indonesia Juara Semesta, program
 
 > Ini proyek latihan seleksi, **bukan situs resmi** Nurul Fikri. Data program, jadwal, dan cabang adalah data contoh.
 
-- **Demo (deploy):** _isi tautan Vercel/Netlify di sini_
+- **Demo (deploy):** https://bimbel-nurul-fikri-xxxx.vercel.app
 - **Mockup:** _isi tautan Figma/Canva/Penpot di sini_ (berkas sumber ada di folder [`mockup/`](mockup))
 - **Catatan riset identitas visual:** [`docs/RISET-IDENTITAS-VISUAL.md`](docs/RISET-IDENTITAS-VISUAL.md)
 
@@ -14,13 +14,13 @@ Web app satu halaman-ganti-halaman (SPA) yang memperkenalkan layanan bimbel dan 
 
 ### Halaman
 
-| Rute | Isi |
-|---|---|
-| `/` | Beranda: hero, keunggulan, program unggulan, alur pendaftaran, ajakan daftar |
-| `/program` | Daftar program dengan filter jenjang (Semua, SD, SMP, SMA, Gap Year) |
-| `/program/:id` | Detail program, mata pelajaran, ringkasan, tombol daftar |
-| `/daftar` | Formulir pendaftaran dengan validasi dan halaman konfirmasi |
-| `*` | Halaman 404 |
+| Rute           | Isi                                                                          |
+| -------------- | ---------------------------------------------------------------------------- |
+| `/`            | Beranda: hero, keunggulan, program unggulan, alur pendaftaran, ajakan daftar |
+| `/program`     | Daftar program dengan filter jenjang (Semua, SD, SMP, SMA, Gap Year)         |
+| `/program/:id` | Detail program, mata pelajaran, ringkasan, tombol daftar                     |
+| `/daftar`      | Formulir pendaftaran dengan validasi dan halaman konfirmasi                  |
+| `*`            | Halaman 404                                                                  |
 
 ### Fitur
 
