@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>Papan Gaya – Bimbel Nurul Fikri (konsep)</title>
+<style>
+@font-face{font-family:Poppins;font-weight:400;src:url('../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2')}@font-face{font-family:Poppins;font-weight:500;src:url('../node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2')}@font-face{font-family:Poppins;font-weight:600;src:url('../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2')}@font-face{font-family:Poppins;font-weight:700;src:url('../node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2')}@font-face{font-family:Poppins;font-weight:800;src:url('../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2')}@font-face{font-family:Cinzel;font-weight:700;src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2')}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Cinzel:wght@700&display=swap');
+*{box-sizing:border-box}body{margin:0;width:1440px;padding:56px;font-family:Poppins,sans-serif;background:#F6FAFF;color:#1B2A4E}
+h1{font-size:40px;margin:0 0 4px;color:#203070}h2{font-size:22px;margin:0 0 18px;color:#203070}
+.sub{color:#5B6B8C;margin:0 0 36px}
+.row{display:grid;gap:28px;margin-bottom:36px}.c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:repeat(3,1fr)}
+.panel{background:#fff;border:1px solid #DCE7F5;border-radius:20px;padding:28px}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.sw div{border-radius:14px;padding:14px;min-height:112px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13px;line-height:1.35}
+.sw b{font-size:14px}.dark{color:#fff}
+.grad{height:90px;border-radius:14px;background:linear-gradient(135deg,#203070 0%,#17508a 38%,#0D688F 68%,#0B88B1 100%);color:#fff;display:flex;align-items:end;padding:12px;font-size:13px;margin-top:14px}
+.btn{display:inline-block;font-weight:600;padding:14px 22px;border-radius:12px;margin:0 10px 10px 0}
+.p{background:linear-gradient(180deg,#02A9F7,#0A84D6);color:#fff}.w{background:#fff;border:2px solid #C3ECFF;color:#083090}
+.chip{display:inline-block;padding:6px 14px;border-radius:999px;background:#DDF2FF;color:#083090;font-weight:600;font-size:13px;margin:0 8px 8px 0}
+.logo{font-family:Cinzel,serif;font-size:44px;color:#083090;line-height:1}
+.note{font-size:13px;color:#5B6B8C;margin-top:10px}
+td{padding:4px 18px 4px 0;font-size:14px}
+</style></head><body>
+<h1>Papan Gaya · Bimbel Nurul Fikri</h1>
+<p class="sub">Konsep web app untuk tes seleksi frontend. Warna diambil dari tangkapan layar beranda resmi bimbelnurulfikri.id.</p>
+
+<div class="row c2">
+ <div class="panel"><h2>Warna utama</h2>
+  <div class="sw">
+   <div class="dark" style="background:#083090"><b>Navy logo</b>#083090<br>judul, tautan, logo</div>
+   <div class="dark" style="background:#203070"><b>Deep</b>#203070<br>awal gradien, footer</div>
+   <div class="dark" style="background:#0D688F"><b>Ocean</b>#0D688F<br>tengah gradien</div>
+   <div class="dark" style="background:#0B88B1"><b>Aqua</b>#0B88B1<br>akhir gradien</div>
+   <div class="dark" style="background:#02A9F7"><b>Sky (CTA)</b>#02A9F7<br>tombol utama</div>
+   <div style="background:#C3ECFF"><b>Sky 200</b>#C3ECFF<br>menu aktif</div>
+   <div style="background:#DDF2FF"><b>Sky 100</b>#DDF2FF<br>badge, ikon</div>
+   <div style="background:#00E8B8"><b>Mint</b>#00E8B8<br>blob, aksen angka</div>
+  </div>
+  <div class="grad">Gradien hero 135°: #203070 → #17508A → #0D688F → #0B88B1</div>
+ </div>
+ <div class="panel"><h2>Aksen & netral</h2>
+  <div class="sw">
+   <div style="background:#F0B088"><b>Peach</b>#F0B088<br>pesawat kertas</div>
+   <div style="background:#FAD69F"><b>Sand</b>#FAD69F<br>sorotan hangat</div>
+   <div class="dark" style="background:#F82838"><b>Merah</b>#F82838<br>error / bendera</div>
+   <div class="dark" style="background:#1B2A4E"><b>Teks</b>#1B2A4E</div>
+   <div class="dark" style="background:#5B6B8C"><b>Muted</b>#5B6B8C</div>
+   <div style="background:#DCE7F5"><b>Garis</b>#DCE7F5</div>
+   <div style="background:#F6FAFF;border:1px solid #DCE7F5"><b>Latar</b>#F6FAFF</div>
+   <div style="background:#fff;border:1px solid #DCE7F5"><b>Putih</b>#FFFFFF</div>
+  </div>
+  <p class="note">Kesan: biru dominan (tepercaya, akademis), mint dan peach sebagai aksen ceria untuk pelajar.</p>
+ </div>
+</div>
+
+<div class="row c3">
+ <div class="panel"><h2>Tipografi</h2>
+  <div class="logo">NURUL FIKRI</div><p class="note">Cinzel 700 · wordmark logo (serif kapital)</p>
+  <p style="font-size:34px;font-weight:800;margin:14px 0 0;line-height:1.1;color:#203070">Poppins 800<br>Judul hero</p>
+  <p style="font-size:18px;font-weight:600;margin:12px 0 4px">Poppins 600 · subjudul & tombol</p>
+  <p style="font-size:15px;margin:0">Poppins 400 · teks isi 16px, tinggi baris 1,6.</p>
+ </div>
+ <div class="panel"><h2>Komponen</h2>
+  <span class="btn p">Daftar Sekarang →</span><span class="btn w">Lihat Program</span><br>
+  <span class="chip">SD</span><span class="chip">SMP</span><span class="chip" style="background:#02A9F7;color:#fff">Aktif</span>
+  <table style="margin-top:8px"><tr><td>Radius kartu</td><td><b>20 px</b></td></tr><tr><td>Radius tombol/input</td><td><b>12 px</b></td></tr><tr><td>Navbar</td><td><b>pil putih, radius 22 px</b></td></tr><tr><td>Bayangan</td><td><b>lembut, bernuansa navy</b></td></tr></table>
+ </div>
+ <div class="panel"><h2>Tata letak</h2>
+  <table>
+   <tr><td>Lebar konten</td><td><b>maks. 1180 px</b></td></tr>
+   <tr><td>Desktop</td><td><b>≥ 1025 px · grid 3 kolom</b></td></tr>
+   <tr><td>Tablet</td><td><b>≤ 1024 px · grid 2 kolom</b></td></tr>
+   <tr><td>Mobile</td><td><b>≤ 640 px · 1 kolom</b></td></tr>
+   <tr><td>Menu</td><td><b>≤ 860 px · hamburger</b></td></tr>
+  </table>
+  <p class="note">Ornamen: blob mint, pesawat kertas peach, lingkaran putus-putus mint, dan pola titik halus di hero.</p>
+ </div>
+</div>
+</body></html>
