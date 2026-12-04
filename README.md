@@ -5,7 +5,7 @@ Mini project tes teknis **Frontend Magang** (PT Indonesia Juara Semesta, program
 > Ini proyek latihan seleksi, **bukan situs resmi** Nurul Fikri. Data program, jadwal, dan cabang adalah data contoh.
 
 - **Demo (deploy):** https://bimbel-nurul-fikri.vercel.app
-- **Mockup:** _isi tautan Figma/Canva/Penpot di sini_ (berkas sumber ada di folder [`mockup/`](mockup))
+- **Mockup:** https://www.figma.com/design/tdANdOudBFBsPBLtdIXKVa/Mockup-Website-Bimbel-Nurul-Fikri---Nadhea-Ameylia?node-id=0-1&t=ySxTk8Bqd09OBrsZ-1
 - **Catatan riset identitas visual:** [`docs/RISET-IDENTITAS-VISUAL.md`](docs/RISET-IDENTITAS-VISUAL.md)
 
 ## Deskripsi
