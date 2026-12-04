@@ -11,16 +11,16 @@ Dokumen ini menyertai Tugas 1 (mockup). Objek rancangan: **BKB (Bimbingan dan Ko
 
 ## 2. Temuan identitas visual
 
-| Aspek | Temuan |
-|---|---|
-| Logo | Wordmark "NURUL FIKRI" huruf serif kapital biru tua, di atasnya tulisan kecil "Bimbingan dan Konsultasi Belajar", di bawahnya tagline miring kecil, dengan ikon figur di sisi kiri. |
-| Warna dominan | Biru tua ke biru toska (gradien) sebagai latar hero; biru langit terang `#02A9F7` untuk tombol ajakan. |
-| Warna aksen | Hijau mint `#00E8B8` (bentuk organik), peach/oranye lembut `#F0B088` (pesawat kertas), merah `#F82838` (bendera pada seragam siswa). |
+| Aspek            | Temuan                                                                                                                                                                               |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Logo             | Wordmark "NURUL FIKRI" huruf serif kapital biru tua, di atasnya tulisan kecil "Bimbingan dan Konsultasi Belajar", di bawahnya tagline miring kecil, dengan ikon figur di sisi kiri.  |
+| Warna dominan    | Biru tua ke biru toska (gradien) sebagai latar hero; biru langit terang `#02A9F7` untuk tombol ajakan.                                                                               |
+| Warna aksen      | Hijau mint `#00E8B8` (bentuk organik), peach/oranye lembut `#F0B088` (pesawat kertas), merah `#F82838` (bendera pada seragam siswa).                                                 |
 | Bentuk dan corak | Navbar berbentuk pil putih bersudut sangat membulat; item menu aktif berlatar biru muda; bentuk blob organik, lingkaran putus-putus, pesawat kertas. Semua tampak ramah dan dinamis. |
-| Tipografi | Judul sans-serif geometris sangat tebal berukuran besar; teks isi sans-serif bersih; logo memakai serif kapital sehingga terkesan tepercaya dan akademis. |
-| Fotografi | Siswa berseragam yang tersenyum dengan pose bersemangat, dipotong dari latar dan ditempatkan di atas ornamen. |
-| Karakter brand | Tepercaya (sejak 1985, pengalaman lebih dari 40 tahun), energik, memotivasi, dekat dengan pelajar; nuansa nilai religius pada tagline logo. |
-| Nada bahasa | Bersemangat dan mengajak, mis. ajakan meraih prestasi; kata sapaan santai untuk pelajar. |
+| Tipografi        | Judul sans-serif geometris sangat tebal berukuran besar; teks isi sans-serif bersih; logo memakai serif kapital sehingga terkesan tepercaya dan akademis.                            |
+| Fotografi        | Siswa berseragam yang tersenyum dengan pose bersemangat, dipotong dari latar dan ditempatkan di atas ornamen.                                                                        |
+| Karakter brand   | Tepercaya (sejak 1985, pengalaman lebih dari 40 tahun), energik, memotivasi, dekat dengan pelajar; nuansa nilai religius pada tagline logo.                                          |
+| Nada bahasa      | Bersemangat dan mengajak, mis. ajakan meraih prestasi; kata sapaan santai untuk pelajar.                                                                                             |
 
 ## 3. Keputusan desain dan alasannya
 
@@ -41,5 +41,6 @@ Dokumen ini menyertai Tugas 1 (mockup). Objek rancangan: **BKB (Bimbingan dan Ko
 
 ## 5. Keterbatasan
 
-- Kode warna dan font bukan dari panduan merek resmi (lihat bagian 1).
+- Kode warna dan font bukan dari panduan merek resmi.
 - Riset hanya mencakup beranda; halaman lain situs resmi tidak dianalisis.
+- Logo pada rancangan adalah wordmark buatan sendiri, bukan berkas logo resmi.
